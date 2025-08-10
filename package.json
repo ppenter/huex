@@ -1,0 +1,50 @@
+{
+  "name": "huex",
+  "version": "0.2.0",
+  "description": "Human readable regex builder for TypeScript",
+  "main": "index.ts",
+  "module": "index.ts",
+  "type": "module",
+  "types": "index.ts",
+  "exports": {
+    ".": {
+      "import": "./index.ts",
+      "types": "./index.ts"
+    }
+  },
+  "files": [
+    "index.ts",
+    "README.md"
+  ],
+  "keywords": [
+    "regex",
+    "regular-expression",
+    "validation",
+    "typescript",
+    "builder",
+    "human-readable",
+    "form-validation",
+    "input-validation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/huex.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/huex/issues"
+  },
+  "homepage": "https://github.com/yourusername/huex#readme",
+  "scripts": {
+    "test": "bun run test.ts",
+    "build": "tsc",
+    "dev": "bun --watch test.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
